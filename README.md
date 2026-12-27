@@ -22,7 +22,22 @@ Light Score is made for Zigbee lights and tested with Zigbee2MQTT. It controls l
 
 ## Install
 
-### With HACS
+Light Score is not in the public catalog yet, so you add it from its link. This button works in both Marketplace and HACS:
+
+[![Open Light Score in your Home Assistant](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=stevesinchak&repository=ha-light-score&category=integration)
+
+Or follow the steps for your version. When you are done, **Light Score** appears in the sidebar for administrators.
+
+### Home Assistant 2026.11 or later, with Marketplace
+
+Marketplace is built in. To add something from a link, it asks you to connect a GitHub account.
+
+1. Go to **Settings > Marketplace** and select **Add from link** in the upper-right corner.
+2. Enter `https://github.com/stevesinchak/ha-light-score` and select **Add**.
+3. Open **Light Score** in the list and select **Install**.
+4. The setup page opens when the installation is done. If Home Assistant asks for a restart first, restart it. Then go to **Settings > Devices & services > Add integration** and add **Light Score**.
+
+### Home Assistant 2026.3 to 2026.10, with HACS
 
 1. In HACS, open the menu at the top right and choose **Custom repositories**.
 2. Add `https://github.com/stevesinchak/ha-light-score` with the type **Integration**.
@@ -30,21 +45,17 @@ Light Score is made for Zigbee lights and tested with Zigbee2MQTT. It controls l
 4. Restart Home Assistant.
 5. Go to **Settings > Devices & services > Add integration** and add **Light Score**.
 
-This button does steps 1 and 2 for you:
-
-[![Open Light Score in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=stevesinchak&repository=ha-light-score&category=integration)
-
-**Light Score** then appears in the sidebar for administrators.
-
 ### By hand
 
-Copy the folder `custom_components/light_score` into `custom_components` in your Home Assistant configuration folder. Then follow steps 4 and 5 above.
+1. Copy the folder `custom_components/light_score` into `custom_components` in your Home Assistant configuration folder. Create `custom_components` if it is missing.
+2. Restart Home Assistant.
+3. Go to **Settings > Devices & services > Add integration** and add **Light Score**.
 
 ### Update or remove
 
 Updating never touches your sheets. They are kept in a separate `light_score` folder. Restart Home Assistant after each update.
 
-To remove Light Score, delete it under **Settings > Devices & services**, then in HACS. Your sheets stay in the `light_score` folder until you delete it.
+To remove Light Score, delete it under **Settings > Devices & services**, then uninstall it in Marketplace or remove it in HACS. Your sheets stay in the `light_score` folder until you delete it.
 
 ## Make your first show
 

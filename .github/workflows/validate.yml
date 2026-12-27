@@ -30,7 +30,7 @@ jobs:
           -c https://raw.githubusercontent.com/home-assistant/core/${{ matrix.home-assistant }}/homeassistant/package_constraints.txt
       - run: ruff check . && ruff format --check .
       - run: pytest
-      - run: node --test tests/
+      - run: node --test tests/*.mjs
 
   hassfest:
     runs-on: ubuntu-latest

@@ -1,6 +1,7 @@
 {
   "domain": "light_score",
   "name": "Light Score",
+  "categories": ["lighting"],
   "codeowners": ["@stevesinchak"],
   "config_flow": true,
   "dependencies": ["frontend", "http", "panel_custom", "websocket_api"],
