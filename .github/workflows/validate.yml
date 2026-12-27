@@ -1,0 +1,46 @@
+name: Validate
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # Each plugin version pins one Home Assistant version
+        include:
+          - { plugin: "0.13.317", home-assistant: "2026.3.1" }
+          - { plugin: "0.13.375", home-assistant: "2026.10.4" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      # Without Home Assistant's own version pins, the plugin fails to load
+      - run: >-
+          pip install ruff playwright habluetooth home-assistant-frontend
+          pytest-homeassistant-custom-component==${{ matrix.plugin }}
+          -c https://raw.githubusercontent.com/home-assistant/core/${{ matrix.home-assistant }}/homeassistant/package_constraints.txt
+      - run: ruff check . && ruff format --check .
+      - run: pytest
+      - run: node --test tests/
+
+  hassfest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: home-assistant/actions/hassfest@master
+
+  hacs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: hacs/action@main
+        with:
+          category: integration

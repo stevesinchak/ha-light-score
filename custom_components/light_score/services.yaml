@@ -1,0 +1,9 @@
+play:
+  fields:
+    sheet:
+      required: true
+      example: Porch opener
+      selector:
+        text:
+
+stop:

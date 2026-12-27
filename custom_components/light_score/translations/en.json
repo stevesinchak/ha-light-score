@@ -1,0 +1,26 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Light Score",
+        "description": "Set up Light Score? Sheets go in the light_score folder inside your Home Assistant configuration folder."
+      }
+    }
+  },
+  "services": {
+    "play": {
+      "name": "Play",
+      "description": "Plays a light sheet. A show that is already playing is stopped first.",
+      "fields": {
+        "sheet": {
+          "name": "Sheet",
+          "description": "The name of the sheet, as written inside its file."
+        }
+      }
+    },
+    "stop": {
+      "name": "Stop",
+      "description": "Stops the show and returns the lights to how they were before it."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "name": "Porch opener",
+  "length": 12.0,
+  "light_lead_ms": 0,
+  "at_end": "restore",
+  "tracks": [
+    {
+      "light": "light.porch_left",
+      "cues": [
+        { "at": 0.0, "state": "color", "rgb": [255, 0, 0], "brightness": 100, "fade": 0 },
+        { "at": 4.5, "state": "off", "fade": 1.0 },
+        { "at": 6.0, "state": "color", "rgb": [0, 80, 255], "brightness": 60, "fade": 2.0 }
+      ]
+    },
+    {
+      "light": "light.porch_strip",
+      "cues": [
+        { "at": 0.0, "state": "off", "fade": 0 },
+        { "at": 4.5, "state": "effect", "effect": "candle", "brightness": 80, "fade": 0 }
+      ]
+    }
+  ]
+}

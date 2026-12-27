@@ -1,0 +1,222 @@
+{
+  "format": 1,
+  "name": "My light sheet",
+  "length": 30,
+  "light_lead_ms": 0,
+  "at_end": "restore",
+  "tracks": [
+    {
+      "light": "light.porch_left",
+      "cues": [
+        {
+          "at": 0,
+          "state": "color",
+          "rgb": [
+            255,
+            59,
+            48
+          ],
+          "brightness": 100,
+          "fade": 0
+        },
+        {
+          "at": 2,
+          "state": "off",
+          "fade": 0
+        },
+        {
+          "at": 4.5,
+          "state": "color",
+          "rgb": [
+            63,
+            107,
+            255
+          ],
+          "brightness": 100,
+          "fade": 0
+        },
+        {
+          "at": 5.5,
+          "state": "off",
+          "fade": 0
+        },
+        {
+          "at": 6.5,
+          "state": "color",
+          "rgb": [
+            63,
+            107,
+            255
+          ],
+          "brightness": 100,
+          "fade": 0
+        },
+        {
+          "at": 7.5,
+          "state": "off",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "light": "light.porch_right",
+      "cues": [
+        {
+          "at": 0,
+          "state": "off",
+          "fade": 0
+        },
+        {
+          "at": 1,
+          "state": "color",
+          "rgb": [
+            255,
+            138,
+            31
+          ],
+          "brightness": 100,
+          "fade": 0
+        },
+        {
+          "at": 3,
+          "state": "off",
+          "fade": 0
+        },
+        {
+          "at": 5.5,
+          "state": "color",
+          "rgb": [
+            161,
+            77,
+            255
+          ],
+          "brightness": 100,
+          "fade": 0
+        },
+        {
+          "at": 6.5,
+          "state": "off",
+          "fade": 0
+        },
+        {
+          "at": 7.5,
+          "state": "color",
+          "rgb": [
+            161,
+            77,
+            255
+          ],
+          "brightness": 100,
+          "fade": 0
+        },
+        {
+          "at": 9,
+          "state": "off",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "light": "light.living_room",
+      "cues": [
+        {
+          "at": 0,
+          "state": "off",
+          "fade": 0
+        },
+        {
+          "at": 2,
+          "state": "color",
+          "rgb": [
+            255,
+            213,
+            46
+          ],
+          "brightness": 100,
+          "fade": 1
+        },
+        {
+          "at": 4,
+          "state": "off",
+          "fade": 1
+        },
+        {
+          "at": 6,
+          "state": "color",
+          "rgb": [
+            255,
+            95,
+            176
+          ],
+          "brightness": 100,
+          "fade": 1
+        },
+        {
+          "at": 8,
+          "state": "off",
+          "fade": 1
+        }
+      ]
+    },
+    {
+      "light": "light.hallway",
+      "cues": [
+        {
+          "at": 0,
+          "state": "off",
+          "fade": 0
+        },
+        {
+          "at": 3,
+          "state": "color",
+          "rgb": [
+            47,
+            211,
+            230
+          ],
+          "brightness": 100,
+          "fade": 0
+        },
+        {
+          "at": 5,
+          "state": "off",
+          "fade": 0
+        },
+        {
+          "at": 7,
+          "state": "color",
+          "kelvin": 2700,
+          "brightness": 60,
+          "fade": 0
+        },
+        {
+          "at": 9,
+          "state": "off",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "light": "light.led_strip",
+      "cues": [
+        {
+          "at": 0,
+          "state": "off",
+          "fade": 0
+        },
+        {
+          "at": 4,
+          "state": "effect",
+          "effect": "candle",
+          "brightness": 80,
+          "fade": 0
+        },
+        {
+          "at": 9,
+          "state": "off",
+          "fade": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "domain": "light_score",
+  "name": "Light Score",
+  "codeowners": ["@stevesinchak"],
+  "config_flow": true,
+  "dependencies": ["frontend", "http", "panel_custom", "websocket_api"],
+  "documentation": "https://github.com/stevesinchak/ha-light-score",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/stevesinchak/ha-light-score/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "2026.12.1"
+}
